@@ -3,7 +3,7 @@
   "note": "모든 에셋은 사용자가 제공한 카드 PDF·룰북·효과음에서만 추출/변환했습니다. 경로를 바꾸려면 js/assetConfig.js를 수정하세요(이 파일은 문서용 사본).",
   "config": {
     "basePath": "./assets/",
-    "version": "20261206d",
+    "version": "20261206e",
     "cards": {
       "garden": "cards/garden/{id}_{side}.webp",
       "action": "cards/action/{id}_{face}.webp",
@@ -44,19 +44,18 @@
     "og": "og/og-image.jpg",
     "sfx": {
       "draw": [
-        "sfx/draw_1.mp3",
-        "sfx/draw_2.mp3",
-        "sfx/draw_3.mp3"
+        "sfx/card_take_a.mp3",
+        "sfx/card_take_b.mp3"
       ],
       "shuffle": [
         "sfx/shuffle_1.mp3",
         "sfx/shuffle_2.mp3"
       ],
       "pick": [
-        "sfx/pick.mp3"
+        "sfx/card_pick.mp3"
       ],
       "placeCard": [
-        "sfx/place_card.mp3"
+        "sfx/card_place.mp3"
       ],
       "flip": [
         "sfx/flip.mp3"
@@ -687,24 +686,29 @@
       "source": "card-game-sfx-lite-v2/wav/oneshots/coin_flip_01.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
+      "path": "./assets/sfx/card_pick.mp3",
+      "bytes": 4448,
+      "source": "oxidvideos-taking-playing-card-2-522516.mp3 → 클리핑 복원·고음/치찰음 제거·트림·페이드"
+    },
+    {
+      "path": "./assets/sfx/card_place.mp3",
+      "bytes": 3459,
+      "source": "oxidvideos-taking-playing-card-3-522513.mp3 → 짧게 편집"
+    },
+    {
+      "path": "./assets/sfx/card_take_a.mp3",
+      "bytes": 4006,
+      "source": "oxidvideos-taking-playing-card-3-522513.mp3 → 클리핑 복원·고음/치찰음 제거·중음 보강·트림·페이드"
+    },
+    {
+      "path": "./assets/sfx/card_take_b.mp3",
+      "bytes": 3930,
+      "source": "oxidvideos-taking-playing-card-522520.mp3 → 클리핑 복원·고음/치찰음 제거·트림·페이드"
+    },
+    {
       "path": "./assets/sfx/clear_garden.mp3",
       "bytes": 15476,
       "source": "tabletop-tactile-50 WAV/cards_board_47_chips_pour.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
-    },
-    {
-      "path": "./assets/sfx/draw_1.mp3",
-      "bytes": 2389,
-      "source": "tabletop-tactile-50 WAV/cards_board_01_draw_card.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
-    },
-    {
-      "path": "./assets/sfx/draw_2.mp3",
-      "bytes": 1451,
-      "source": "tabletop-tactile-50 WAV/cards_board_11_draw_fast.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
-    },
-    {
-      "path": "./assets/sfx/draw_3.mp3",
-      "bytes": 2991,
-      "source": "tabletop-tactile-50 WAV/cards_board_12_draw_slow.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
       "path": "./assets/sfx/error.mp3",
@@ -740,16 +744,6 @@
       "path": "./assets/sfx/phase.mp3",
       "bytes": 4988,
       "source": "card-game-sfx-lite-v2/wav/oneshots/turn_end_01.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
-    },
-    {
-      "path": "./assets/sfx/pick.mp3",
-      "bytes": 3772,
-      "source": "tabletop-tactile-50 WAV/cards_board_26_card_reveal.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
-    },
-    {
-      "path": "./assets/sfx/place_card.mp3",
-      "bytes": 1477,
-      "source": "tabletop-tactile-50 WAV/cards_board_02_place_card.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
       "path": "./assets/sfx/remove_cube.mp3",

@@ -9,7 +9,7 @@
  * ===================================================================== */
 window.ASSET_CONFIG = {
   basePath: './assets/',
-  version: '20261206d', // 파일을 바꾸면 이 값을 올려 주세요(브라우저 캐시 갱신)
+  version: '20261206e', // 파일을 바꾸면 이 값을 올려 주세요(브라우저 캐시 갱신)
   cards: {
     // {id}: s1~s8(스타팅), e1~e18(익스팬션) · {side}: f(앞=비업그레이드) / b(뒤=업그레이드)
     garden: 'cards/garden/{id}_{side}.webp',
@@ -46,10 +46,10 @@ window.ASSET_CONFIG = {
   // 효과음: 제공 파일(tabletop-tactile 50 WAV, card-game-sfx-lite-v2, kenney-switch-7)을
   // 저역/초고역 정리 + 치찰음(고음) 감쇠 + 잘림 없는 음량(-6~-16dBFS) + 앞뒤 페이드로 다듬은 버전
   sfx: {
-    draw: ['sfx/draw_1.mp3', 'sfx/draw_2.mp3', 'sfx/draw_3.mp3'],
+    draw: ['sfx/card_take_a.mp3', 'sfx/card_take_b.mp3'], // oxidvideos taking-playing-card(3·1) 편집
     shuffle: ['sfx/shuffle_1.mp3', 'sfx/shuffle_2.mp3'],
-    pick: ['sfx/pick.mp3'],
-    placeCard: ['sfx/place_card.mp3'],
+    pick: ['sfx/card_pick.mp3'], // oxidvideos taking-playing-card-2 편집
+    placeCard: ['sfx/card_place.mp3'], // oxidvideos taking-playing-card-3 편집
     flip: ['sfx/flip.mp3'],
     water: ['sfx/water_1.mp3', 'sfx/water_2.mp3'],
     rot: ['sfx/rot_1.mp3', 'sfx/rot_2.mp3'],
