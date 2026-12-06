@@ -9,16 +9,17 @@
   const CFG = G.ASSET_CONFIG;
   const A = {
     ctx: null, buffers: {}, html: {}, unlocked: false,
-    sfxOn: true, bgmOn: true, sfxVol: 0.8, bgmVol: 0.35,
+    sfxOn: true, bgmOn: true, sfxVol: 0.8, bgmVol: CFG.bgmDefaultVolume != null ? CFG.bgmDefaultVolume : 0.3, bgmTrack: CFG.bgmDefault || ((CFG.bgmTracks || [])[0] || {}).id,
     sfxGain: null, bgmGain: null, limiter: null, bgmEl: null, bgmSrc: null,
-    lastPlay: {}, voices: [], MAX_VOICES: 6, settingsKey: 'aleas-garden-audio-v2',
+    lastPlay: {}, voices: [], MAX_VOICES: 6, settingsKey: 'aleas-garden-audio-v3',
   };
   try {
     const s = JSON.parse(localStorage.getItem(A.settingsKey) || '{}');
     ['sfxOn', 'bgmOn'].forEach(k => { if (typeof s[k] === 'boolean') A[k] = s[k]; });
     ['sfxVol', 'bgmVol'].forEach(k => { if (typeof s[k] === 'number') A[k] = Math.min(1, Math.max(0, s[k])); });
+    if (s.bgmTrack && (CFG.bgmTracks || []).some(t => t.id === s.bgmTrack)) A.bgmTrack = s.bgmTrack;
   } catch (e) {}
-  function save() { try { localStorage.setItem(A.settingsKey, JSON.stringify({ sfxOn: A.sfxOn, bgmOn: A.bgmOn, sfxVol: A.sfxVol, bgmVol: A.bgmVol })); } catch (e) {} }
+  function save() { try { localStorage.setItem(A.settingsKey, JSON.stringify({ sfxOn: A.sfxOn, bgmOn: A.bgmOn, sfxVol: A.sfxVol, bgmVol: A.bgmVol, bgmTrack: A.bgmTrack })); } catch (e) {} }
   const url = p => CFG.basePath + p;
   const curve = v => v * v; // 사람 귀에 자연스러운 볼륨 곡선
   function allFiles() { const set = new Set(); Object.values(CFG.sfx).forEach(v => (v || []).forEach(f => set.add(f))); return [...set]; }
@@ -41,9 +42,9 @@
     if (A.sfxGain) A.sfxGain.gain.value = A.sfxOn ? curve(A.sfxVol) : 0;
     if (A.bgmGain) {
       const t = A.ctx.currentTime; const g = A.bgmGain.gain;
-      g.cancelScheduledValues(t); g.setValueAtTime(g.value, t); g.linearRampToValueAtTime(A.bgmOn ? curve(A.bgmVol) : 0, t + 0.25);
+      g.cancelScheduledValues(t); g.setValueAtTime(g.value, t); g.linearRampToValueAtTime(A.bgmOn ? A.bgmVol : 0, t + 0.25);
     }
-    if (A.bgmEl && !A.bgmSrc) A.bgmEl.volume = A.bgmOn ? curve(A.bgmVol) : 0; // 대체 경로
+    if (A.bgmEl && !A.bgmSrc) A.bgmEl.volume = A.bgmOn ? A.bgmVol : 0; // 대체 경로
   }
   function loadBuffer(f) {
     if (!A.ctx || A.buffers[f]) return Promise.resolve();
@@ -82,14 +83,25 @@
     let el = A.html[f]; if (!el) { el = new Audio(url(f)); A.html[f] = el; }
     try { const c = el.cloneNode(); c.volume = Math.min(1, vol * curve(A.sfxVol)); c.play().catch(() => {}); } catch (e) {}
   };
+  function trackFile() { const t = (CFG.bgmTracks || []).find(x => x.id === A.bgmTrack) || (CFG.bgmTracks || [])[0]; return t ? t.file : null; }
   A.startBgm = function () {
-    if (!CFG.bgm || !A.bgmOn || !A.unlocked) return;
+    const file = trackFile();
+    if (!file || !A.bgmOn || !A.unlocked) return;
     if (!A.bgmEl) {
-      const el = new Audio(url(CFG.bgm)); el.loop = true; el.preload = 'auto'; A.bgmEl = el;
+      const el = new Audio(url(file)); el.loop = true; el.preload = 'auto'; A.bgmEl = el; A.bgmFile = file;
       try { if (A.ctx) { A.bgmSrc = A.ctx.createMediaElementSource(el); A.bgmSrc.connect(A.bgmGain); A.bgmGain.gain.value = 0; } } catch (e) { A.bgmSrc = null; }
     }
     applyVolumes();
     A.bgmEl.play().catch(() => {});
+  };
+  A.setBgmTrack = function (id) {
+    if (!(CFG.bgmTracks || []).some(t => t.id === id)) return;
+    A.bgmTrack = id; save();
+    if (!A.bgmEl) { if (A.bgmOn) A.startBgm(); return; }
+    const file = trackFile(); if (file === A.bgmFile) { if (A.bgmOn) A.startBgm(); return; }
+    // 짧게 줄였다가 곡 교체 후 다시 키우기
+    if (A.bgmGain && A.ctx) { const t = A.ctx.currentTime; A.bgmGain.gain.cancelScheduledValues(t); A.bgmGain.gain.setValueAtTime(A.bgmGain.gain.value, t); A.bgmGain.gain.linearRampToValueAtTime(0, t + 0.2); }
+    setTimeout(() => { A.bgmEl.src = url(file); A.bgmFile = file; A.bgmEl.currentTime = 0; if (A.bgmOn) { A.bgmOn = true; A.startBgm(); } }, 220);
   };
   A.stopBgm = function () { if (A.bgmEl) A.bgmEl.pause(); };
   A.setSfxVol = function (v) { A.sfxVol = v; if (v > 0) A.sfxOn = true; applyVolumes(); save(); };

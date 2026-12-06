@@ -646,7 +646,8 @@
   function openSound() {
     const row = (id, label, on, vol) => `<div class="vol-row"><div class="vol-top"><b>${label}</b><button class="btn sm${on ? ' primary' : ''}" id="${id}T">${on ? '켜짐' : '꺼짐'}</button></div>
       <div class="vol-line"><span>🔈</span><input type="range" id="${id}" min="0" max="100" step="1" value="${Math.round(vol * 100)}"><span class="vol-v" id="${id}V">${Math.round(vol * 100)}</span></div></div>`;
-    const b = openModal('소리 설정', row('volBgm', '배경음', AU.bgmOn, AU.bgmVol) + row('volSfx', '효과음', AU.sfxOn, AU.sfxVol) +
+    const tracks = (CFG.bgmTracks || []).map(t => `<button data-t="${t.id}" class="${t.id === AU.bgmTrack ? 'on' : ''}">${t.name}</button>`).join('');
+    const b = openModal('소리 설정', `<div class="vol-row"><div class="vol-top"><b>배경음 선택</b></div><div class="seg trk" id="bgmPick">${tracks}</div></div>` + row('volBgm', '배경음 볼륨', AU.bgmOn, AU.bgmVol) + row('volSfx', '효과음 볼륨', AU.sfxOn, AU.sfxVol) +
       `<p style="font-size:12px;color:var(--ink2);margin:10px 0 0">카카오톡 인앱 브라우저에서는 화면을 한 번 터치한 뒤부터 소리가 나요. 설정은 자동 저장돼요.</p>`, [{ label: '닫기', cls: 'primary', fn: closeModal }]);
     AU.unlock();
     const bind = (id, setVol, toggle, getOn) => {
@@ -657,6 +658,12 @@
       const sync = () => { const on = getOn(); t.textContent = on ? '켜짐' : '꺼짐'; t.classList.toggle('primary', on); syncSoundBtns(); };
     };
     bind('volBgm', v => AU.setBgmVol(v), () => AU.toggleBgm(), () => AU.bgmOn);
+    b.querySelector('#bgmPick').addEventListener('click', e => {
+      const x = e.target.closest('button'); if (!x) return;
+      b.querySelectorAll('#bgmPick button').forEach(y => y.classList.toggle('on', y === x));
+      if (!AU.bgmOn) { AU.toggleBgm(); const t = b.querySelector('#volBgmT'); t.textContent = '켜짐'; t.classList.add('primary'); }
+      AU.setBgmTrack(x.dataset.t); syncSoundBtns();
+    });
     bind('volSfx', v => AU.setSfxVol(v), () => AU.toggleSfx(), () => AU.sfxOn);
   }
   function syncSoundBtns() {

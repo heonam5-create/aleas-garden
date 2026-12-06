@@ -109,7 +109,20 @@
       ],
       "trackExtra": null
     },
-    "bgm": "sfx/bgm_garden.mp3"
+    "bgmTracks": [
+      {
+        "id": "piano",
+        "name": "평화로운 정원 · 피아노",
+        "file": "sfx/bgm_piano.mp3"
+      },
+      {
+        "id": "patio",
+        "name": "정원 테라스 · 어쿠스틱",
+        "file": "sfx/bgm_patio.mp3"
+      }
+    ],
+    "bgmDefault": "piano",
+    "bgmDefaultVolume": 0.3
   },
   "emptySlots": {
     "pieces.cubeWater": "워터 큐브 이미지(없으면 CSS 파란 큐브)",
@@ -658,9 +671,14 @@
       "source": "AleasGarden_Rulebook_v1-3.pdf 페이지 렌더"
     },
     {
-      "path": "./assets/sfx/bgm_garden.mp3",
-      "bytes": 1729559,
-      "source": "simplesound-dark-cinematic-horror-443334.mp3 → -20 LUFS 정규화·루프 페이드"
+      "path": "./assets/sfx/bgm_patio.mp3",
+      "bytes": 984755,
+      "source": "higheruniversalman-garden-patio-calm-acoustic-lifestyle-background-music-232592.mp3 → -20 LUFS 정규화·클리핑 정리·루프 페이드"
+    },
+    {
+      "path": "./assets/sfx/bgm_piano.mp3",
+      "bytes": 2871423,
+      "source": "harumachimusic-peaceful-garden-healing-light-piano-for-meditation-zen-landscapes-112199.mp3 → -20 LUFS 정규화·루프 페이드"
     },
     {
       "path": "./assets/sfx/buy.mp3",

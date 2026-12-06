@@ -67,6 +67,13 @@ window.ASSET_CONFIG = {
     error: ['sfx/error.mp3'],
     trackExtra: null, // 플레이스홀더
   },
-  // 배경음: simplesound-dark-cinematic-horror-443334.mp3 → 음량 정규화(-20 LUFS)·루프용 페이드
-  bgm: 'sfx/bgm_garden.mp3',
+  // 배경음(선택 가능): 음량 -20 LUFS 정규화 · 반복 이음새 페이드 처리
+  //  - piano: harumachimusic-peaceful-garden-healing-light-piano-...-112199.mp3
+  //  - patio: higheruniversalman-garden-patio-calm-acoustic-lifestyle-...-232592.mp3
+  bgmTracks: [
+    { id: 'piano', name: '평화로운 정원 · 피아노', file: 'sfx/bgm_piano.mp3' },
+    { id: 'patio', name: '정원 테라스 · 어쿠스틱', file: 'sfx/bgm_patio.mp3' },
+  ],
+  bgmDefault: 'piano',
+  bgmDefaultVolume: 0.3,
 };
