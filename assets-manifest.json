@@ -43,81 +43,73 @@
     "og": "og/og-image.jpg",
     "sfx": {
       "draw": [
-        "sfx/take_card_1.mp3",
-        "sfx/take_card_2.mp3",
-        "sfx/take_card_3.mp3",
-        "sfx/card_draw_01.mp3"
+        "sfx/draw_1.mp3",
+        "sfx/draw_2.mp3",
+        "sfx/draw_3.mp3"
       ],
       "shuffle": [
-        "sfx/riffle_shuffle.mp3",
-        "sfx/card_shuffle.mp3",
-        "sfx/riffle_card_shuffle.mp3",
-        "sfx/card_shuffle_riffle_01.mp3"
-      ],
-      "shuffleShort": [
-        "sfx/shuffle_deck.mp3"
+        "sfx/shuffle_1.mp3",
+        "sfx/shuffle_2.mp3"
       ],
       "pick": [
-        "sfx/card_deal_01.mp3",
-        "sfx/card_slide_01.mp3"
+        "sfx/pick.mp3"
       ],
       "placeCard": [
-        "sfx/place_card.mp3",
-        "sfx/card_place_01.mp3"
+        "sfx/place_card.mp3"
       ],
       "flip": [
-        "sfx/card_flip_01.mp3"
+        "sfx/flip.mp3"
       ],
       "water": [
-        "sfx/chip_single_01.mp3"
+        "sfx/water_1.mp3",
+        "sfx/water_2.mp3"
       ],
       "rot": [
-        "sfx/chips_slide_01.mp3",
-        "sfx/chips_stack_01.mp3"
+        "sfx/rot_1.mp3",
+        "sfx/rot_2.mp3"
       ],
       "removeCube": [
-        "sfx/place_chips.mp3"
+        "sfx/remove_cube.mp3"
       ],
       "clearGarden": [
-        "sfx/place_chips.mp3"
+        "sfx/clear_garden.mp3"
       ],
       "fail": [
-        "sfx/card_burn_01.mp3"
+        "sfx/fail.mp3"
       ],
       "upgrade": [
-        "sfx/card_foil_shine_01.mp3"
+        "sfx/upgrade.mp3"
       ],
       "buy": [
-        "sfx/coin_flip_01.mp3"
+        "sfx/buy.mp3"
       ],
       "tick": [
-        "sfx/score_tick_01.mp3"
+        "sfx/tick.mp3"
       ],
       "milestone": [
-        "sfx/mult_up_01.mp3"
+        "sfx/milestone.mp3"
       ],
       "phase": [
-        "sfx/turn_end_01.mp3"
+        "sfx/phase.mp3"
       ],
       "win": [
-        "sfx/hand_win_jingle_01.mp3",
-        "sfx/hand_win_01.mp3"
+        "sfx/win.mp3"
       ],
       "lose": [
-        "sfx/hand_lose_01.mp3"
+        "sfx/lose.mp3"
       ],
       "ui": [
-        "sfx/card_select_01.mp3"
+        "sfx/ui.mp3"
       ],
       "hover": [
-        "sfx/card_hover_01.mp3"
+        "sfx/hover.mp3"
       ],
       "error": [
-        "sfx/deck_tap_01.mp3"
+        "sfx/error.mp3"
       ],
       "trackExtra": null
     },
-    "bgm": "sfx/bgm_table_loop.mp3"
+    "bgm": "sfx/bgm_garden.mp3"
   },
   "emptySlots": {
     "pieces.cubeWater": "워터 큐브 이미지(없으면 CSS 파란 큐브)",
@@ -666,159 +658,134 @@
       "source": "AleasGarden_Rulebook_v1-3.pdf 페이지 렌더"
     },
     {
-      "path": "./assets/sfx/bgm_table_loop.mp3",
-      "bytes": 300714,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/loops/card_table_quiet_loop_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/bgm_garden.mp3",
+      "bytes": 1729559,
+      "source": "simplesound-dark-cinematic-horror-443334.mp3 → -20 LUFS 정규화·루프 페이드"
     },
     {
-      "path": "./assets/sfx/card_burn_01.mp3",
-      "bytes": 15404,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_burn_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/buy.mp3",
+      "bytes": 7254,
+      "source": "card-game-sfx-lite-v2/wav/oneshots/coin_flip_01.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_deal_01.mp3",
-      "bytes": 4798,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_deal_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/clear_garden.mp3",
+      "bytes": 15476,
+      "source": "tabletop-tactile-50 WAV/cards_board_47_chips_pour.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_draw_01.mp3",
-      "bytes": 4433,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_draw_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/draw_1.mp3",
+      "bytes": 5361,
+      "source": "tabletop-tactile-50 WAV/cards_board_01_draw_card.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_flip_01.mp3",
-      "bytes": 2604,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_flip_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/draw_2.mp3",
+      "bytes": 3692,
+      "source": "tabletop-tactile-50 WAV/cards_board_11_draw_fast.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_foil_shine_01.mp3",
-      "bytes": 12113,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_foil_shine_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/draw_3.mp3",
+      "bytes": 7734,
+      "source": "tabletop-tactile-50 WAV/cards_board_12_draw_slow.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_hover_01.mp3",
-      "bytes": 2238,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_hover_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/error.mp3",
+      "bytes": 5753,
+      "source": "tabletop-tactile-50 WAV/cards_board_25_deck_square.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_place_01.mp3",
-      "bytes": 3335,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_place_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/fail.mp3",
+      "bytes": 5281,
+      "source": "tabletop-tactile-50 WAV/cards_board_21_discard_hand.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_select_01.mp3",
-      "bytes": 5164,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_select_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/flip.mp3",
+      "bytes": 5231,
+      "source": "tabletop-tactile-50 WAV/cards_board_03_flip_card.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_shuffle.mp3",
-      "bytes": 25101,
-      "source": "freesound_community-card-shuffle-94662.mp3 (2초로 트림+페이드)"
+      "path": "./assets/sfx/hover.mp3",
+      "bytes": 4294,
+      "source": "tabletop-tactile-50 WAV/cards_board_09_move_piece.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_shuffle_riffle_01.mp3",
-      "bytes": 20524,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_shuffle_riffle_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/lose.mp3",
+      "bytes": 5741,
+      "source": "card-game-sfx-lite-v2/wav/oneshots/hand_lose_01.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/card_slide_01.mp3",
-      "bytes": 6261,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_slide_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/milestone.mp3",
+      "bytes": 4285,
+      "source": "card-game-sfx-lite-v2/wav/oneshots/mult_up_01.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/chip_single_01.mp3",
-      "bytes": 2604,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/chip_single_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/phase.mp3",
+      "bytes": 4988,
+      "source": "card-game-sfx-lite-v2/wav/oneshots/turn_end_01.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/chips_slide_01.mp3",
-      "bytes": 6627,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/chips_slide_01.ogg → iOS 호환 mp3 변환"
-    },
-    {
-      "path": "./assets/sfx/chips_stack_01.mp3",
-      "bytes": 7358,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/chips_stack_01.ogg → iOS 호환 mp3 변환"
-    },
-    {
-      "path": "./assets/sfx/coin_flip_01.mp3",
-      "bytes": 19793,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/coin_flip_01.ogg → iOS 호환 mp3 변환"
-    },
-    {
-      "path": "./assets/sfx/deck_tap_01.mp3",
-      "bytes": 3701,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/deck_tap_01.ogg → iOS 호환 mp3 변환"
-    },
-    {
-      "path": "./assets/sfx/hand_lose_01.mp3",
-      "bytes": 17964,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/hand_lose_01.ogg → iOS 호환 mp3 변환"
-    },
-    {
-      "path": "./assets/sfx/hand_win_01.mp3",
-      "bytes": 20158,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/hand_win_01.ogg → iOS 호환 mp3 변환"
-    },
-    {
-      "path": "./assets/sfx/hand_win_jingle_01.mp3",
-      "bytes": 18330,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/hand_win_jingle_01.ogg → iOS 호환 mp3 변환"
-    },
-    {
-      "path": "./assets/sfx/mult_up_01.mp3",
-      "bytes": 9918,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/mult_up_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/pick.mp3",
+      "bytes": 6742,
+      "source": "tabletop-tactile-50 WAV/cards_board_26_card_reveal.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
       "path": "./assets/sfx/place_card.mp3",
-      "bytes": 10752,
-      "source": "oxidvideos-placing-playing-card-522514.mp3 (원본 그대로)"
+      "bytes": 4031,
+      "source": "tabletop-tactile-50 WAV/cards_board_02_place_card.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/place_chips.mp3",
-      "bytes": 24576,
-      "source": "oxidvideos-placing-poker-chips-522521.mp3 (원본 그대로)"
+      "path": "./assets/sfx/remove_cube.mp3",
+      "bytes": 3823,
+      "source": "tabletop-tactile-50 WAV/cards_board_40_piece_pickup.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/riffle_card_shuffle.mp3",
-      "bytes": 24813,
-      "source": "freesound_community-riffle-card-shuffle-104313.mp3 (2초로 트림+페이드)"
+      "path": "./assets/sfx/rot_1.mp3",
+      "bytes": 3587,
+      "source": "tabletop-tactile-50 WAV/cards_board_37_wood_token_place.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/riffle_shuffle.mp3",
-      "bytes": 22221,
-      "source": "freesound_community-riffle-shuffle-46706.mp3 (1.8초로 트림+페이드)"
+      "path": "./assets/sfx/rot_2.mp3",
+      "bytes": 4029,
+      "source": "tabletop-tactile-50 WAV/cards_board_39_heavy_piece_place.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/score_tick_01.mp3",
-      "bytes": 2238,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/score_tick_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/shuffle_1.mp3",
+      "bytes": 17116,
+      "source": "tabletop-tactile-50 WAV/cards_board_05_shuffle_deck.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/shuffle_deck.mp3",
-      "bytes": 20736,
-      "source": "oxidvideos-shuffling-deck-of-cards-522518.mp3 (원본 그대로)"
+      "path": "./assets/sfx/shuffle_2.mp3",
+      "bytes": 6769,
+      "source": "tabletop-tactile-50 WAV/cards_board_23_riffle_short.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/take_card_1.mp3",
-      "bytes": 19968,
-      "source": "oxidvideos-taking-playing-card-522520.mp3 (원본 그대로)"
+      "path": "./assets/sfx/tick.mp3",
+      "bytes": 4083,
+      "source": "tabletop-tactile-50 WAV/cards_board_15_card_corner_tap.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/take_card_2.mp3",
-      "bytes": 16128,
-      "source": "oxidvideos-taking-playing-card-2-522516.mp3 (원본 그대로)"
+      "path": "./assets/sfx/ui.mp3",
+      "bytes": 3923,
+      "source": "kenney-switch-7.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/take_card_3.mp3",
-      "bytes": 11520,
-      "source": "oxidvideos-taking-playing-card-3-522513.mp3 (원본 그대로)"
+      "path": "./assets/sfx/upgrade.mp3",
+      "bytes": 7130,
+      "source": "card-game-sfx-lite-v2/wav/oneshots/card_foil_shine_01.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
-      "path": "./assets/sfx/turn_end_01.mp3",
-      "bytes": 12844,
-      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/turn_end_01.ogg → iOS 호환 mp3 변환"
+      "path": "./assets/sfx/water_1.mp3",
+      "bytes": 3222,
+      "source": "tabletop-tactile-50 WAV/cards_board_38_plastic_token_place.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
+    },
+    {
+      "path": "./assets/sfx/water_2.mp3",
+      "bytes": 3197,
+      "source": "tabletop-tactile-50 WAV/cards_board_44_chip_single.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
+    },
+    {
+      "path": "./assets/sfx/win.mp3",
+      "bytes": 12167,
+      "source": "card-game-sfx-lite-v2/wav/oneshots/hand_win_jingle_01.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     }
   ]
 }

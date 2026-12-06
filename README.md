@@ -36,7 +36,11 @@ aleas-garden/
 ## 2. 에셋 원칙
 
 - **이미지**: 보내주신 `AleasGarden_1cardLayout_v1-3.pdf`(1장 = 1페이지)를 렌더링한 뒤 재단선에 맞춰 잘라낸 것만 씁니다. 아이콘과 공유 썸네일도 이 카드 이미지와 룰북에서 잘라 만들었습니다.
-- **사운드**: 보내주신 mp3 9개와 `card-game-sfx-lite-v2.zip`만 씁니다. 아이폰 호환을 위해 ogg는 mp3로 바꿨고, 4~5초짜리 셔플 소리는 2초 안쪽으로 잘랐습니다. Web Audio로 소리를 합성하지 않습니다.
+- **사운드**: 보내주신 `tabletop-tactile-50-card-board-game-sfx-WAV.zip`, `card-game-sfx-lite-v2.zip`, `kenney-switch-7.wav`, 배경음 `simplesound-dark-cinematic-horror-443334.mp3`만 씁니다. Web Audio로 소리를 합성하지 않습니다.
+  - 치찰음·지직 소리를 없애려고 모든 효과음을 다시 손봤습니다: 저역(70Hz 이하)·고역(5~9kHz 이상) 정리, 3.5kHz 위 고음 감쇠, 잡음 제거, 최대 음량을 -6~-16dBFS로 낮춤(잘림 0), 앞뒤 페이드.
+  - 처음 버전에 쓰던 oxidvideos·freesound 효과음은 녹음이 이미 잘려(클리핑) 있고 고음이 심해서 뺐습니다.
+  - 재생할 때도 리미터를 걸고 동시 재생을 6개로 제한해, 여러 소리가 겹쳐도 찢어지지 않습니다.
+  - 배경음은 음량을 -20 LUFS로 맞추고 반복 이음새에 페이드를 넣었습니다. 🔊 소리 설정에서 배경음·효과음 볼륨을 각각 0~100으로 조절할 수 있고, 설정은 저장됩니다.
 - **비어 있는 슬롯**(`assetConfig.js`에서 값이 `null`인 항목):
   - `pieces.cubeWater`, `pieces.cubeRot`: 큐브 이미지가 제공되지 않아 CSS로 그린 파란/검은 큐브를 씁니다. png를 넣고 경로만 적으면 바로 바뀝니다.
   - `sfx.trackExtra`: 따로 쓰고 싶은 효과음이 있으면 넣으세요.

@@ -124,7 +124,7 @@
       tc.appendChild(im);
     });
     $('#btnContinue').hidden = !loadGame();
-    $('#btnSoundT').textContent = AU.sfxOn ? '효과음 켜짐' : '효과음 꺼짐';
+    syncSoundBtns();
   }
   function segInit(id, cb) {
     $(id).addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $(id).querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); AU.play('ui'); cb(b.dataset.v); });
@@ -140,7 +140,7 @@
   };
   $('#btnContinue').onclick = () => { st = loadGame(); if (!st) return; st.fx = []; undo = []; ui.prevGardenLen = st.garden.length; resetUi(); show('game'); AU.play('ui'); render(); };
   $('#btnRulesT').onclick = () => openRules();
-  $('#btnSoundT').onclick = () => { AU.toggleSfx(); $('#btnSoundT').textContent = AU.sfxOn ? '효과음 켜짐' : '효과음 꺼짐'; AU.play('ui'); };
+  $('#btnSoundT').onclick = () => openSound();
   $('#btnUndo').onclick = doUndo;
   $('#btnRules').onclick = () => openRules();
   $('#btnSound').onclick = () => openSound();
@@ -644,9 +644,25 @@
     if (st.gardenDeck.length) { b.appendChild(el('div', 'sec-t', '가든 덱(순서 비공개)')); b.appendChild(cardGrid(st.gardenDeck.slice().sort((a, c) => a.id.localeCompare(c.id)), e => zoomGarden(e))); }
   }
   function openSound() {
-    openModal('소리 설정', `<p>카카오톡 인앱 브라우저에서는 화면을 한 번 터치한 뒤부터 소리가 나요.</p>`, [
-      { label: AU.sfxOn ? '효과음 끄기' : '효과음 켜기', fn: () => { AU.toggleSfx(); closeModal(); $('#btnSound').classList.toggle('off', !AU.sfxOn); } },
-      { label: AU.bgmOn ? '배경음 끄기' : '배경음 켜기', fn: () => { AU.toggleBgm(); closeModal(); } }]);
+    const row = (id, label, on, vol) => `<div class="vol-row"><div class="vol-top"><b>${label}</b><button class="btn sm${on ? ' primary' : ''}" id="${id}T">${on ? '켜짐' : '꺼짐'}</button></div>
+      <div class="vol-line"><span>🔈</span><input type="range" id="${id}" min="0" max="100" step="1" value="${Math.round(vol * 100)}"><span class="vol-v" id="${id}V">${Math.round(vol * 100)}</span></div></div>`;
+    const b = openModal('소리 설정', row('volBgm', '배경음', AU.bgmOn, AU.bgmVol) + row('volSfx', '효과음', AU.sfxOn, AU.sfxVol) +
+      `<p style="font-size:12px;color:var(--ink2);margin:10px 0 0">카카오톡 인앱 브라우저에서는 화면을 한 번 터치한 뒤부터 소리가 나요. 설정은 자동 저장돼요.</p>`, [{ label: '닫기', cls: 'primary', fn: closeModal }]);
+    AU.unlock();
+    const bind = (id, setVol, toggle, getOn) => {
+      const r = b.querySelector('#' + id), v = b.querySelector('#' + id + 'V'), t = b.querySelector('#' + id + 'T');
+      r.addEventListener('input', () => { v.textContent = r.value; setVol(r.value / 100); sync(); });
+      r.addEventListener('change', () => { if (id === 'volSfx') AU.play('ui'); });
+      t.onclick = () => { toggle(); sync(); if (id === 'volSfx') AU.play('ui'); };
+      const sync = () => { const on = getOn(); t.textContent = on ? '켜짐' : '꺼짐'; t.classList.toggle('primary', on); syncSoundBtns(); };
+    };
+    bind('volBgm', v => AU.setBgmVol(v), () => AU.toggleBgm(), () => AU.bgmOn);
+    bind('volSfx', v => AU.setSfxVol(v), () => AU.toggleSfx(), () => AU.sfxOn);
+  }
+  function syncSoundBtns() {
+    const any = AU.sfxOn || AU.bgmOn;
+    $('#btnSound').classList.toggle('off', !any);
+    $('#btnSoundT').textContent = '소리 설정 (' + (AU.bgmOn ? '배경음 ' + Math.round(AU.bgmVol * 100) : '배경음 끔') + ' · ' + (AU.sfxOn ? '효과음 ' + Math.round(AU.sfxVol * 100) : '효과음 끔') + ')';
   }
   function openMenu() {
     openModal('메뉴', `<div class="logbox">${st.log.slice(-12).reverse().map(l => `<p>${l}</p>`).join('')}</div>`, [
