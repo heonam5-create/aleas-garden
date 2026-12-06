@@ -11,7 +11,7 @@
     ctx: null, buffers: {}, html: {}, unlocked: false,
     sfxOn: true, bgmOn: true, sfxVol: 0.8, bgmVol: CFG.bgmDefaultVolume != null ? CFG.bgmDefaultVolume : 0.3, bgmTrack: CFG.bgmDefault || ((CFG.bgmTracks || [])[0] || {}).id,
     sfxGain: null, bgmGain: null, limiter: null, bgmEl: null, bgmSrc: null,
-    lastPlay: {}, voices: [], MAX_VOICES: 6, settingsKey: 'aleas-garden-audio-v3',
+    lastPlay: {}, voices: [], MAX_VOICES: 6, settingsKey: 'aleas-garden-audio-v4',
   };
   try {
     const s = JSON.parse(localStorage.getItem(A.settingsKey) || '{}');

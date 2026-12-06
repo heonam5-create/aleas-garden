@@ -9,7 +9,7 @@
  * ===================================================================== */
 window.ASSET_CONFIG = {
   basePath: './assets/',
-  version: '20261206e', // 파일을 바꾸면 이 값을 올려 주세요(브라우저 캐시 갱신)
+  version: '20261206f', // 파일을 바꾸면 이 값을 올려 주세요(브라우저 캐시 갱신)
   cards: {
     // {id}: s1~s8(스타팅), e1~e18(익스팬션) · {side}: f(앞=비업그레이드) / b(뒤=업그레이드)
     garden: 'cards/garden/{id}_{side}.webp',
@@ -76,5 +76,5 @@ window.ASSET_CONFIG = {
     { id: 'patio', name: '정원 테라스 · 어쿠스틱', file: 'sfx/bgm_patio.mp3' },
   ],
   bgmDefault: 'piano',
-  bgmDefaultVolume: 0.3,
+  bgmDefaultVolume: 0.35,
 };
