@@ -3,6 +3,7 @@
   "note": "모든 에셋은 사용자가 제공한 카드 PDF·룰북·효과음에서만 추출/변환했습니다. 경로를 바꾸려면 js/assetConfig.js를 수정하세요(이 파일은 문서용 사본).",
   "config": {
     "basePath": "./assets/",
+    "version": "20261206d",
     "cards": {
       "garden": "cards/garden/{id}_{side}.webp",
       "action": "cards/action/{id}_{face}.webp",
@@ -692,17 +693,17 @@
     },
     {
       "path": "./assets/sfx/draw_1.mp3",
-      "bytes": 5361,
+      "bytes": 2389,
       "source": "tabletop-tactile-50 WAV/cards_board_01_draw_card.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
       "path": "./assets/sfx/draw_2.mp3",
-      "bytes": 3692,
+      "bytes": 1451,
       "source": "tabletop-tactile-50 WAV/cards_board_11_draw_fast.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
       "path": "./assets/sfx/draw_3.mp3",
-      "bytes": 7734,
+      "bytes": 2991,
       "source": "tabletop-tactile-50 WAV/cards_board_12_draw_slow.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
@@ -712,12 +713,12 @@
     },
     {
       "path": "./assets/sfx/fail.mp3",
-      "bytes": 5281,
+      "bytes": 7961,
       "source": "tabletop-tactile-50 WAV/cards_board_21_discard_hand.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
       "path": "./assets/sfx/flip.mp3",
-      "bytes": 5231,
+      "bytes": 1661,
       "source": "tabletop-tactile-50 WAV/cards_board_03_flip_card.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
@@ -742,12 +743,12 @@
     },
     {
       "path": "./assets/sfx/pick.mp3",
-      "bytes": 6742,
+      "bytes": 3772,
       "source": "tabletop-tactile-50 WAV/cards_board_26_card_reveal.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
       "path": "./assets/sfx/place_card.mp3",
-      "bytes": 4031,
+      "bytes": 1477,
       "source": "tabletop-tactile-50 WAV/cards_board_02_place_card.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
@@ -767,12 +768,12 @@
     },
     {
       "path": "./assets/sfx/shuffle_1.mp3",
-      "bytes": 17116,
+      "bytes": 5776,
       "source": "tabletop-tactile-50 WAV/cards_board_05_shuffle_deck.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {
       "path": "./assets/sfx/shuffle_2.mp3",
-      "bytes": 6769,
+      "bytes": 5959,
       "source": "tabletop-tactile-50 WAV/cards_board_23_riffle_short.wav → 고음 감쇠·잡음 제거·음량 정리·페이드"
     },
     {

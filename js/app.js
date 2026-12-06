@@ -67,8 +67,8 @@
     const list = st.fx.splice(0); let drawDelay = 0;
     list.forEach(e => {
       switch (e.type) {
-        case 'draw': ui.newCards = true; setTimeout(() => AU.play('draw'), drawDelay); drawDelay += 110; break;
-        case 'shuffle': AU.play('shuffle', { vol: 0.8 }); break;
+        case 'draw': ui.newCards = true; if (drawDelay < 300) { setTimeout(() => AU.play('draw', { vol: 0.8 }), drawDelay + 150); } drawDelay += 160; break;
+        case 'shuffle': AU.play('shuffle', { vol: 0.7 }); break;
         case 'pick': AU.play('pick'); break;
         case 'cubes': e.keys.forEach(k => ui.dropKeys.add(k)); AU.play(e.color === 'W' ? 'water' : 'rot'); break;
         case 'remove': AU.play('removeCube'); break;
@@ -130,12 +130,20 @@
     $(id).addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $(id).querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); AU.play('ui'); cb(b.dataset.v); });
   }
   segInit('#optDiff', v => ui.opts.easy = v === 'easy');
+  function syncBgmSeg() { const cur = AU.bgmOn ? AU.bgmTrack : 'off'; document.querySelectorAll('#optBgm button').forEach(b => b.classList.toggle('on', b.dataset.v === cur)); }
+  $('#optBgm').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return; AU.unlock();
+    if (b.dataset.v === 'off') { if (AU.bgmOn) AU.toggleBgm(); }
+    else { if (!AU.bgmOn) AU.toggleBgm(); AU.setBgmTrack(b.dataset.v); }
+    syncBgmSeg(); syncSoundBtns();
+  });
+  syncBgmSeg();
   segInit('#optAdv', v => ui.opts.adv = v === '1');
   function askConfirm(text, yes) { openModal('확인', `<p>${text}</p>`, [{ label: '취소', fn: closeModal }, { label: '확인', cls: 'primary', fn: () => { closeModal(); yes(); } }]); }
   $('#btnNew').onclick = () => { if (loadGame()) askConfirm('진행 중인 게임이 있어요. 새로 시작할까요?', startNew); else startNew(); };
   function startNew() {
     st = AG.newGame(ui.opts); undo = []; ui.prevGardenLen = 0; resetUi();
-    show('game'); processFx(); AU.play('shuffle'); render(); saveGame();
+    show('game'); processFx(); render(); saveGame();
     try { if (!localStorage.getItem('aleas-garden-tut')) { localStorage.setItem('aleas-garden-tut', '1'); setTimeout(showQuickGuide, 400); } } catch (e) {}
   };
   $('#btnContinue').onclick = () => { st = loadGame(); if (!st) return; st.fx = []; undo = []; ui.prevGardenLen = st.garden.length; resetUi(); show('game'); AU.play('ui'); render(); };
@@ -578,7 +586,7 @@
         <div class="stats"><div>수행한 액션<br><b>${st.stats.actions}</b></div><div>모은 블라썸 총합<br><b>${st.stats.totalBlossom}</b></div>
         <div>가든 카드 수<br><b>${st.all.length}</b></div><div>업그레이드한 카드<br><b>${st.all.filter(e => e.side === 'back').length}</b></div></div></div>`;
       body.appendChild(cardGrid(st.all, e => zoomGarden(e)));
-      foot.append(btn('공유하기', '', shareGame), btn('타이틀로', '', () => { ov.hidden = true; st = null; goTitle(); }), btn('다시 하기', 'primary', () => { st = AG.newGame(st.opts); undo = []; resetUi(); ov.hidden = true; processFx(); AU.play('shuffle'); render(); saveGame(); }));
+      foot.append(btn('공유하기', '', shareGame), btn('타이틀로', '', () => { ov.hidden = true; st = null; goTitle(); }), btn('다시 하기', 'primary', () => { st = AG.newGame(st.opts); undo = []; resetUi(); ov.hidden = true; processFx(); render(); saveGame(); }));
     }
     ov.append(head, body, foot);
     if (ov.dataset.phase === st.phase + st.year) body.scrollTop = keepScroll; ov.dataset.phase = st.phase + st.year;
@@ -667,6 +675,7 @@
     bind('volSfx', v => AU.setSfxVol(v), () => AU.toggleSfx(), () => AU.sfxOn);
   }
   function syncSoundBtns() {
+    if (typeof syncBgmSeg === 'function') syncBgmSeg();
     const any = AU.sfxOn || AU.bgmOn;
     $('#btnSound').classList.toggle('off', !any);
     $('#btnSoundT').textContent = '소리 설정 (' + (AU.bgmOn ? '배경음 ' + Math.round(AU.bgmVol * 100) : '배경음 끔') + ' · ' + (AU.sfxOn ? '효과음 ' + Math.round(AU.sfxVol * 100) : '효과음 끔') + ')';

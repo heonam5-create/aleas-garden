@@ -20,7 +20,7 @@
     if (s.bgmTrack && (CFG.bgmTracks || []).some(t => t.id === s.bgmTrack)) A.bgmTrack = s.bgmTrack;
   } catch (e) {}
   function save() { try { localStorage.setItem(A.settingsKey, JSON.stringify({ sfxOn: A.sfxOn, bgmOn: A.bgmOn, sfxVol: A.sfxVol, bgmVol: A.bgmVol, bgmTrack: A.bgmTrack })); } catch (e) {} }
-  const url = p => CFG.basePath + p;
+  const url = p => CFG.basePath + p + (CFG.version ? '?v=' + CFG.version : '');
   const curve = v => v * v; // 사람 귀에 자연스러운 볼륨 곡선
   function allFiles() { const set = new Set(); Object.values(CFG.sfx).forEach(v => (v || []).forEach(f => set.add(f))); return [...set]; }
 
