@@ -1,0 +1,824 @@
+{
+  "name": "Alea's Garden (web) asset manifest",
+  "note": "모든 에셋은 사용자가 제공한 카드 PDF·룰북·효과음에서만 추출/변환했습니다. 경로를 바꾸려면 js/assetConfig.js를 수정하세요(이 파일은 문서용 사본).",
+  "config": {
+    "basePath": "./assets/",
+    "cards": {
+      "garden": "cards/garden/{id}_{side}.webp",
+      "action": "cards/action/{id}_{face}.webp",
+      "misc": {
+        "sunFront": "cards/misc/sun_f.webp",
+        "sunBack": "cards/misc/sun_b.webp",
+        "track1Front": "cards/misc/track1_f.webp",
+        "track1Back": "cards/misc/track1_b.webp",
+        "track2Front": "cards/misc/track2_f.webp",
+        "track2Back": "cards/misc/track2_b.webp",
+        "refFront": "cards/misc/ref_f.webp",
+        "refBack": "cards/misc/ref_b.webp"
+      }
+    },
+    "icons": {
+      "title": "icons/title.png",
+      "blossom": "icons/blossom.png",
+      "sun": "icons/sun.png",
+      "coin": "icons/coin.png",
+      "rot": "icons/rot.png",
+      "water": "icons/water.png",
+      "pine": "icons/plot_pine.png",
+      "plotBlossom": "icons/plot_blossom.png",
+      "plotSun": "icons/plot_sun.png",
+      "plotBlank": "icons/plot_blank.png",
+      "plotMitsudomoe": "icons/plot_mitsudomoe.png"
+    },
+    "pieces": {
+      "cubeWater": null,
+      "cubeRot": null
+    },
+    "rules": [
+      "rules/rule_p1.webp",
+      "rules/rule_p2.webp",
+      "rules/rule_p3.webp",
+      "rules/rule_p4.webp"
+    ],
+    "og": "og/og-image.jpg",
+    "sfx": {
+      "draw": [
+        "sfx/take_card_1.mp3",
+        "sfx/take_card_2.mp3",
+        "sfx/take_card_3.mp3",
+        "sfx/card_draw_01.mp3"
+      ],
+      "shuffle": [
+        "sfx/riffle_shuffle.mp3",
+        "sfx/card_shuffle.mp3",
+        "sfx/riffle_card_shuffle.mp3",
+        "sfx/card_shuffle_riffle_01.mp3"
+      ],
+      "shuffleShort": [
+        "sfx/shuffle_deck.mp3"
+      ],
+      "pick": [
+        "sfx/card_deal_01.mp3",
+        "sfx/card_slide_01.mp3"
+      ],
+      "placeCard": [
+        "sfx/place_card.mp3",
+        "sfx/card_place_01.mp3"
+      ],
+      "flip": [
+        "sfx/card_flip_01.mp3"
+      ],
+      "water": [
+        "sfx/chip_single_01.mp3"
+      ],
+      "rot": [
+        "sfx/chips_slide_01.mp3",
+        "sfx/chips_stack_01.mp3"
+      ],
+      "removeCube": [
+        "sfx/place_chips.mp3"
+      ],
+      "clearGarden": [
+        "sfx/place_chips.mp3"
+      ],
+      "fail": [
+        "sfx/card_burn_01.mp3"
+      ],
+      "upgrade": [
+        "sfx/card_foil_shine_01.mp3"
+      ],
+      "buy": [
+        "sfx/coin_flip_01.mp3"
+      ],
+      "tick": [
+        "sfx/score_tick_01.mp3"
+      ],
+      "milestone": [
+        "sfx/mult_up_01.mp3"
+      ],
+      "phase": [
+        "sfx/turn_end_01.mp3"
+      ],
+      "win": [
+        "sfx/hand_win_jingle_01.mp3",
+        "sfx/hand_win_01.mp3"
+      ],
+      "lose": [
+        "sfx/hand_lose_01.mp3"
+      ],
+      "ui": [
+        "sfx/card_select_01.mp3"
+      ],
+      "hover": [
+        "sfx/card_hover_01.mp3"
+      ],
+      "error": [
+        "sfx/deck_tap_01.mp3"
+      ],
+      "trackExtra": null
+    },
+    "bgm": "sfx/bgm_table_loop.mp3"
+  },
+  "emptySlots": {
+    "pieces.cubeWater": "워터 큐브 이미지(없으면 CSS 파란 큐브)",
+    "pieces.cubeRot": "로트 큐브 이미지(없으면 CSS 검은 큐브)",
+    "sfx.trackExtra": "트랙 전용 효과음(선택)"
+  },
+  "files": [
+    {
+      "path": "./assets/cards/action/a01_A.webp",
+      "bytes": 40898,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a01_B.webp",
+      "bytes": 42482,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a02_A.webp",
+      "bytes": 42440,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a02_B.webp",
+      "bytes": 46362,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a03_A.webp",
+      "bytes": 37028,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a03_B.webp",
+      "bytes": 36810,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a04_A.webp",
+      "bytes": 39332,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a04_B.webp",
+      "bytes": 44292,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a05_A.webp",
+      "bytes": 45122,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a05_B.webp",
+      "bytes": 44084,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a06_A.webp",
+      "bytes": 40380,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a06_B.webp",
+      "bytes": 41678,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a07_A.webp",
+      "bytes": 41286,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a07_B.webp",
+      "bytes": 42962,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a08_A.webp",
+      "bytes": 46432,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a08_B.webp",
+      "bytes": 43134,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a09_A.webp",
+      "bytes": 41170,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a09_B.webp",
+      "bytes": 35206,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a10_A.webp",
+      "bytes": 43318,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a10_B.webp",
+      "bytes": 43360,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a11_A.webp",
+      "bytes": 41698,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a11_B.webp",
+      "bytes": 46274,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a12_A.webp",
+      "bytes": 43110,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a12_B.webp",
+      "bytes": 42284,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a13_A.webp",
+      "bytes": 43410,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a13_B.webp",
+      "bytes": 43514,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a14_A.webp",
+      "bytes": 40788,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a14_B.webp",
+      "bytes": 39912,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a15_A.webp",
+      "bytes": 43752,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a15_B.webp",
+      "bytes": 37794,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a16_A.webp",
+      "bytes": 43582,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/action/a16_B.webp",
+      "bytes": 40192,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 액션 카드(양면) 페이지 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e10_b.webp",
+      "bytes": 59062,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e10_f.webp",
+      "bytes": 36124,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e11_b.webp",
+      "bytes": 58792,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e11_f.webp",
+      "bytes": 34258,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e12_b.webp",
+      "bytes": 57866,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e12_f.webp",
+      "bytes": 39416,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e13_b.webp",
+      "bytes": 59930,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e13_f.webp",
+      "bytes": 31444,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e14_b.webp",
+      "bytes": 57742,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e14_f.webp",
+      "bytes": 37922,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e15_b.webp",
+      "bytes": 61818,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e15_f.webp",
+      "bytes": 35264,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e16_b.webp",
+      "bytes": 61606,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e16_f.webp",
+      "bytes": 36738,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e17_b.webp",
+      "bytes": 66032,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e17_f.webp",
+      "bytes": 36848,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e18_b.webp",
+      "bytes": 61574,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e18_f.webp",
+      "bytes": 38202,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e1_b.webp",
+      "bytes": 80478,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e1_f.webp",
+      "bytes": 46138,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e2_b.webp",
+      "bytes": 79252,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e2_f.webp",
+      "bytes": 39980,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e3_b.webp",
+      "bytes": 61596,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e3_f.webp",
+      "bytes": 35770,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e4_b.webp",
+      "bytes": 63408,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e4_f.webp",
+      "bytes": 35264,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e5_b.webp",
+      "bytes": 59074,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e5_f.webp",
+      "bytes": 35396,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e6_b.webp",
+      "bytes": 56652,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e6_f.webp",
+      "bytes": 34740,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e7_b.webp",
+      "bytes": 60172,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e7_f.webp",
+      "bytes": 36308,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e8_b.webp",
+      "bytes": 65592,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e8_f.webp",
+      "bytes": 36652,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e9_b.webp",
+      "bytes": 63350,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/e9_f.webp",
+      "bytes": 35120,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s1_b.webp",
+      "bytes": 72668,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s1_f.webp",
+      "bytes": 38198,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s2_b.webp",
+      "bytes": 72298,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s2_f.webp",
+      "bytes": 37554,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s3_b.webp",
+      "bytes": 73316,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s3_f.webp",
+      "bytes": 38004,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s4_b.webp",
+      "bytes": 71772,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s4_f.webp",
+      "bytes": 37584,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s5_b.webp",
+      "bytes": 71730,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s5_f.webp",
+      "bytes": 37424,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s6_b.webp",
+      "bytes": 71602,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s6_f.webp",
+      "bytes": 37136,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s7_b.webp",
+      "bytes": 69042,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s7_f.webp",
+      "bytes": 37484,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s8_b.webp",
+      "bytes": 72548,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/garden/s8_f.webp",
+      "bytes": 38342,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 정원 카드 페이지를 200dpi 렌더 후 재단선 기준 트림"
+    },
+    {
+      "path": "./assets/cards/misc/ref_b.webp",
+      "bytes": 44564,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 썬/트랙/레퍼런스 카드 트림"
+    },
+    {
+      "path": "./assets/cards/misc/ref_f.webp",
+      "bytes": 49322,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 썬/트랙/레퍼런스 카드 트림"
+    },
+    {
+      "path": "./assets/cards/misc/sun_b.webp",
+      "bytes": 34816,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 썬/트랙/레퍼런스 카드 트림"
+    },
+    {
+      "path": "./assets/cards/misc/sun_f.webp",
+      "bytes": 27802,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 썬/트랙/레퍼런스 카드 트림"
+    },
+    {
+      "path": "./assets/cards/misc/track1_b.webp",
+      "bytes": 14062,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 썬/트랙/레퍼런스 카드 트림"
+    },
+    {
+      "path": "./assets/cards/misc/track1_f.webp",
+      "bytes": 32684,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 썬/트랙/레퍼런스 카드 트림"
+    },
+    {
+      "path": "./assets/cards/misc/track2_b.webp",
+      "bytes": 15686,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 썬/트랙/레퍼런스 카드 트림"
+    },
+    {
+      "path": "./assets/cards/misc/track2_f.webp",
+      "bytes": 39002,
+      "source": "AleasGarden_1cardLayout_v1-3.pdf 썬/트랙/레퍼런스 카드 트림"
+    },
+    {
+      "path": "./assets/icons/blossom.png",
+      "bytes": 18174,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/coin.png",
+      "bytes": 21121,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/plot_blank.png",
+      "bytes": 21558,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/plot_blossom.png",
+      "bytes": 21126,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/plot_mitsudomoe.png",
+      "bytes": 19047,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/plot_pine.png",
+      "bytes": 19896,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/plot_sun.png",
+      "bytes": 17362,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/rot.png",
+      "bytes": 14896,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/sun.png",
+      "bytes": 11985,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/icons/title.png",
+      "bytes": 25615,
+      "source": "룰북 1페이지 타이틀 글자 크롭(배경 투명화)"
+    },
+    {
+      "path": "./assets/icons/water.png",
+      "bytes": 17838,
+      "source": "카드 이미지에서 아이콘/칸 타일 크롭"
+    },
+    {
+      "path": "./assets/og/og-image.jpg",
+      "bytes": 135572,
+      "source": "카드 이미지 + 룰북 타이틀 글자를 합성한 공유 썸네일(1200x630)"
+    },
+    {
+      "path": "./assets/rules/rule_p1.webp",
+      "bytes": 124922,
+      "source": "AleasGarden_Rulebook_v1-3.pdf 페이지 렌더"
+    },
+    {
+      "path": "./assets/rules/rule_p2.webp",
+      "bytes": 131196,
+      "source": "AleasGarden_Rulebook_v1-3.pdf 페이지 렌더"
+    },
+    {
+      "path": "./assets/rules/rule_p3.webp",
+      "bytes": 104220,
+      "source": "AleasGarden_Rulebook_v1-3.pdf 페이지 렌더"
+    },
+    {
+      "path": "./assets/rules/rule_p4.webp",
+      "bytes": 65394,
+      "source": "AleasGarden_Rulebook_v1-3.pdf 페이지 렌더"
+    },
+    {
+      "path": "./assets/sfx/bgm_table_loop.mp3",
+      "bytes": 300714,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/loops/card_table_quiet_loop_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_burn_01.mp3",
+      "bytes": 15404,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_burn_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_deal_01.mp3",
+      "bytes": 4798,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_deal_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_draw_01.mp3",
+      "bytes": 4433,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_draw_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_flip_01.mp3",
+      "bytes": 2604,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_flip_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_foil_shine_01.mp3",
+      "bytes": 12113,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_foil_shine_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_hover_01.mp3",
+      "bytes": 2238,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_hover_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_place_01.mp3",
+      "bytes": 3335,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_place_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_select_01.mp3",
+      "bytes": 5164,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_select_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_shuffle.mp3",
+      "bytes": 25101,
+      "source": "freesound_community-card-shuffle-94662.mp3 (2초로 트림+페이드)"
+    },
+    {
+      "path": "./assets/sfx/card_shuffle_riffle_01.mp3",
+      "bytes": 20524,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_shuffle_riffle_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/card_slide_01.mp3",
+      "bytes": 6261,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/card_slide_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/chip_single_01.mp3",
+      "bytes": 2604,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/chip_single_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/chips_slide_01.mp3",
+      "bytes": 6627,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/chips_slide_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/chips_stack_01.mp3",
+      "bytes": 7358,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/chips_stack_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/coin_flip_01.mp3",
+      "bytes": 19793,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/coin_flip_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/deck_tap_01.mp3",
+      "bytes": 3701,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/deck_tap_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/hand_lose_01.mp3",
+      "bytes": 17964,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/hand_lose_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/hand_win_01.mp3",
+      "bytes": 20158,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/hand_win_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/hand_win_jingle_01.mp3",
+      "bytes": 18330,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/hand_win_jingle_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/mult_up_01.mp3",
+      "bytes": 9918,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/mult_up_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/place_card.mp3",
+      "bytes": 10752,
+      "source": "oxidvideos-placing-playing-card-522514.mp3 (원본 그대로)"
+    },
+    {
+      "path": "./assets/sfx/place_chips.mp3",
+      "bytes": 24576,
+      "source": "oxidvideos-placing-poker-chips-522521.mp3 (원본 그대로)"
+    },
+    {
+      "path": "./assets/sfx/riffle_card_shuffle.mp3",
+      "bytes": 24813,
+      "source": "freesound_community-riffle-card-shuffle-104313.mp3 (2초로 트림+페이드)"
+    },
+    {
+      "path": "./assets/sfx/riffle_shuffle.mp3",
+      "bytes": 22221,
+      "source": "freesound_community-riffle-shuffle-46706.mp3 (1.8초로 트림+페이드)"
+    },
+    {
+      "path": "./assets/sfx/score_tick_01.mp3",
+      "bytes": 2238,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/score_tick_01.ogg → iOS 호환 mp3 변환"
+    },
+    {
+      "path": "./assets/sfx/shuffle_deck.mp3",
+      "bytes": 20736,
+      "source": "oxidvideos-shuffling-deck-of-cards-522518.mp3 (원본 그대로)"
+    },
+    {
+      "path": "./assets/sfx/take_card_1.mp3",
+      "bytes": 19968,
+      "source": "oxidvideos-taking-playing-card-522520.mp3 (원본 그대로)"
+    },
+    {
+      "path": "./assets/sfx/take_card_2.mp3",
+      "bytes": 16128,
+      "source": "oxidvideos-taking-playing-card-2-522516.mp3 (원본 그대로)"
+    },
+    {
+      "path": "./assets/sfx/take_card_3.mp3",
+      "bytes": 11520,
+      "source": "oxidvideos-taking-playing-card-3-522513.mp3 (원본 그대로)"
+    },
+    {
+      "path": "./assets/sfx/turn_end_01.mp3",
+      "bytes": 12844,
+      "source": "card-game-sfx-lite-v2.zip 의 ogg/oneshots/turn_end_01.ogg → iOS 호환 mp3 변환"
+    }
+  ]
+}

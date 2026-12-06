@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f3ead6">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>알레아의 정원 · Alea's Garden</title>
+<meta name="description" content="1인용 폴리오미노 덱빌딩 카드게임 《Alea's Garden》 웹 버전. 정원에 물을 주고 번지는 로트를 다스려 5년 안에 25점을 모으세요.">
+
+<!-- Open Graph (카카오톡/메신저 공유 카드). 배포 주소가 다르면 아래 URL 3곳을 바꿔 주세요 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alea's Garden">
+<meta property="og:title" content="알레아의 정원 · Alea's Garden">
+<meta property="og:description" content="정원에 물을 주고 번지는 로트를 다스려 5년 안에 25점! 1인용 카드게임 · 설치 없이 바로 플레이">
+<meta property="og:url" content="https://heonam5-create.github.io/aleas-garden/">
+<meta property="og:image" content="https://heonam5-create.github.io/aleas-garden/assets/og/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://heonam5-create.github.io/aleas-garden/assets/og/og-image.jpg">
+<link rel="artifact-thumbnail" href="assets/og/og-image.jpg">
+<link rel="icon" href="./assets/icons/blossom.png">
+<link rel="apple-touch-icon" href="./assets/icons/plot_blossom.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="app">
+  <!-- 로딩 -->
+  <section id="boot" class="screen active">
+    <img class="boot-title" src="./assets/icons/title.png" alt="alea's garden">
+    <div class="boot-bar"><i id="bootFill"></i></div>
+    <p id="bootText">카드를 정원에 펼치는 중…</p>
+  </section>
+
+  <!-- 타이틀 -->
+  <section id="title" class="screen">
+    <div class="title-wrap">
+      <img class="title-img" src="./assets/icons/title.png" alt="alea's garden">
+      <p class="subtitle">알레아의 정원 · 1인용 정원 가꾸기 카드게임</p>
+      <div class="title-cards" id="titleCards"></div>
+      <div class="opt-box">
+        <div class="opt-row"><span>난이도</span>
+          <div class="seg" id="optDiff"><button data-v="normal" class="on">보통 (25점+)</button><button data-v="easy">쉬움 (20점+)</button></div>
+        </div>
+        <div class="opt-row"><span>어드밴스드 카드</span>
+          <div class="seg" id="optAdv"><button data-v="1" class="on">포함</button><button data-v="0">제외</button></div>
+        </div>
+      </div>
+      <button class="btn primary big" id="btnNew">새 게임 시작</button>
+      <button class="btn big" id="btnContinue" hidden>이어하기</button>
+      <div class="title-links"><button class="btn ghost" id="btnRulesT">룰 보기</button><button class="btn ghost" id="btnSoundT">효과음 켜짐</button></div>
+      <p class="credit">Game Design: Brave James · Art &amp; co-design: Jon Tiburzi<br>비상업 팬 메이드 디지털 구현 (PnP 자료 기반)</p>
+    </div>
+  </section>
+
+  <!-- 게임 -->
+  <section id="game" class="screen">
+    <header id="hud">
+      <div class="hud-row1">
+        <div class="years" id="years"></div>
+        <div class="phase" id="phaseLabel">액션 페이즈</div>
+        <div class="hud-btns">
+          <button class="ib" id="btnUndo" title="되돌리기">↶</button>
+          <button class="ib" id="btnRules" title="룰">?</button>
+          <button class="ib" id="btnSound" title="소리">♪</button>
+          <button class="ib" id="btnMenu" title="메뉴">☰</button>
+        </div>
+      </div>
+      <div class="hud-row2">
+        <div class="res" id="resBlossom" title="블라썸(업그레이드 자원)"><img data-icon="blossom" alt=""><b>0</b></div>
+        <div class="sun-track" id="sunTrack" title="선라이트 트랙"></div>
+        <div class="res" id="resRes" title="복원력(다음 로트 감소)"><img data-icon="pine" alt=""><b>0</b></div>
+        <div class="res" id="resScore" title="현재 승점"><img data-icon="coin" alt=""><b>0</b></div>
+      </div>
+    </header>
+
+    <main id="board">
+      <div id="gardenWrap"><div id="garden"></div></div>
+      <aside id="side">
+        <div id="piles"></div>
+        <div id="active"></div>
+      </aside>
+    </main>
+
+    <footer id="ctrl">
+      <div id="msg">…</div>
+      <div id="ctrlBtns"></div>
+    </footer>
+  </section>
+
+  <div id="overlay" hidden></div>
+  <div id="modal" hidden><div class="modal-card" id="modalCard"></div></div>
+  <div id="toasts"></div>
+  <div id="floaters"></div>
+</div>
+
+<script src="./js/assetConfig.js"></script>
+<script src="./js/cards.js"></script>
+<script src="./js/engine.js"></script>
+<script src="./js/audio.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
